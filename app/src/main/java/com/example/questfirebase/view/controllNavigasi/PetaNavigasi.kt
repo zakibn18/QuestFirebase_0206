@@ -8,7 +8,6 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.questfirebase.view.EntrySiswaScreen
 import com.example.questfirebase.view.HomeScreen
-import com.example.questfirebase.view.route.DestinasiDetail
 import com.example.questfirebase.view.route.DestinasiEntry
 import com.example.questfirebase.view.route.DestinasiHome
 
@@ -34,7 +33,7 @@ fun HostNavigasi(
             HomeScreen(
                 navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
                 navigateToItemUpdate = {
-                    navController.navigate("${DestinasiDetail.route}/${it}")
+                    // DestinasiDetail belum didaftarkan di NavHost, jadi hindari navigasi ke rute yang belum ada
                 }
             )
         }
